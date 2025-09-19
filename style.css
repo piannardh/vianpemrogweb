@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4 url('img/bege.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: #ffffffb6;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+  background-color: #755343; /* coklat */
+  color: white;
+}
+table td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+
+footer {
+  margin-top: 15px;
+  font-size: 12px;
+  color: gray;
+}
+
+/* Style untuk ikon WhatsApp */
+.whatsapp {
+  position: fixed;
+  top: 50px;
+  left: 460px;
+}
+
+.whatsapp img {
+  width: 45px;
+  height: 45px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.4); /* shadow belakang */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp img:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 6px 20px rgba(37, 211, 102, 0.8); /* hijau glow pas hover */
+}
+
+/* Style untuk ikon Instagram */
+.instagram {
+  position: fixed;
+  top: 50px;
+  right: 460px;
+}
+
+.instagram img {
+  width: 45px;
+  height: 45px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.4); /* shadow belakang */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.instagram img:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 6px 20px rgba(225, 48, 108, 0.8); /* glow IG pas hover */
+}
